@@ -44,7 +44,7 @@
     "@stdlib/napi-argv-int64": "^0.2.3",
     "@stdlib/napi-create-int64": "github:stdlib-js/napi-create-int64#main",
     "@stdlib/napi-export": "^0.3.1",
-    "@stdlib/types": "^0.5.1",
+    "@stdlib/types": "^0.6.0",
     "@stdlib/utils-library-manifest": "^0.2.4"
   },
   "devDependencies": {
